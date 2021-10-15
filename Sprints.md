@@ -15,3 +15,19 @@
 
 ### 15/10/2021
 13:00 Retro
+
+
+# Sprint 2
+18/10/2021 - 28/10/2021
+* Team coach: 
+* Tracker(s): 
+* On-site-customer(s): 
+* Developer: 
+
+## Sprint goal
+* Decide which solutions we go for and where to start.
+* Creating user stories
+* Finish the deliverables.
+
+### 28/10/2021
+14:00 Retro
