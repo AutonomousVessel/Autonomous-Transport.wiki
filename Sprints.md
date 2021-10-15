@@ -5,7 +5,7 @@
 * On-site-customer(s): Boris & Helvis 
 * Developer: Amjad
 
-## Sprint goal
+## Sprint goals
 * Decide which solutions we go for and where to start.
 * Creating user stories
 * Finish the deliverables.
@@ -24,7 +24,7 @@
 * On-site-customer(s): 
 * Developer: 
 
-## Sprint goal
+## Sprint goals
 * Decide which solutions we go for and where to start.
 * Creating user stories
 * Finish the deliverables.
