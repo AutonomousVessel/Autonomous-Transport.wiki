@@ -1,0 +1,13 @@
+# Sprint 1
+04/10/2021 - 15/10/2021
+
+## Sprint goal
+* Decide which solutions we go for and where to start.
+* Creating user stories
+* Finish the deliverables.
+
+### 07/10/2021
+11:00 Meeting
+
+### 15/10/2021
+13:00 Retro
