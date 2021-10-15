@@ -1,6 +1,9 @@
 # Sprint 1
 04/10/2021 - 15/10/2021
-Team coach: Hao Tracker(s): Aadya On-site-customer(s): Boris & Helvis
+* Team coach: Hao 
+* Tracker(s): Aadya 
+* On-site-customer(s): Boris & Helvis 
+* Developer: Amjad
 
 ## Sprint goal
 * Decide which solutions we go for and where to start.
