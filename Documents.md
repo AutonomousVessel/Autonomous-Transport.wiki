@@ -1,1 +1,1 @@
-[Documents](https:  myhz.sharepoint.com teams AnonymousAutonomous Shared%20Documents General)
+[Douments](https://myhz.sharepoint.com/teams/AnonymousAutonomous/Shared%20Documents/General)
