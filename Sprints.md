@@ -19,15 +19,19 @@
 
 # Sprint 2
 18/10/2021 - 28/10/2021
-* Team coach: 
-* Tracker(s): 
-* On-site-customer(s): 
-* Developer: 
+* Team coach: Hao 
+* Tracker(s): Aadya 
+* On-site-customer(s): Boris & Helvis 
+* Developer: Amjad
 
 ## Sprint goals
-* Decide which solutions we go for and where to start.
-* Creating user stories
+* Starting up the website.
+* Creating new user stories.
+* Getting feedback for our project.
 * Finish the deliverables.
+
+### 18/10/2021
+13:00 Sprint planning
 
 ### 28/10/2021
 14:00 Retro
