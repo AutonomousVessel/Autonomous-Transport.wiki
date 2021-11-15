@@ -35,3 +35,19 @@
 
 ### 28/10/2021
 14:00 Retro
+
+# Sprint 3
+15/11/2021 - 26/11/2021
+* Team coach: 
+* Tracker(s): Hao
+* On-site-customer(s): 
+* Developer: 
+
+## Sprint goals
+* placeholder
+
+### 16/11/2021
+09:00 Sprint planning
+
+### ??/11/2021
+14:00 Retro
