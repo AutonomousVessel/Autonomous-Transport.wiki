@@ -48,6 +48,7 @@
 * Get contact with the client 
 * Ask Damen about the 3D model file for your web app
 * Decide the language we will use for the game, and start developing it.
+* finish like 70% of the web app during this sprint.
 
 ### 16/11/2021
 09:00 Sprint planning
