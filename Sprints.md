@@ -38,16 +38,19 @@
 
 # Sprint 3
 15/11/2021 - 26/11/2021
-* Team coach: 
+* Team coach: Amjad
 * Tracker(s): Hao
-* On-site-customer(s): 
-* Developer: 
+* On-site-customer(s): Boris, Helvis
+* Developer: Aadya
 
 ## Sprint goals
-* placeholder
+* Finish the additional information page
+* Get contact with the client 
+* Ask Damen about the 3D model file for your web app
+* Decide the language we will use for the game, and start developing it.
 
 ### 16/11/2021
 09:00 Sprint planning
 
-### ??/11/2021
-14:00 Retro
+### 26/11/2021
+11:00-12:00 Retro (Milan Weug will attend)
