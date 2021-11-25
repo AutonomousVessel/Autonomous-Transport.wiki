@@ -53,5 +53,8 @@
 ### 16/11/2021
 09:00 Sprint planning
 
+### 25/11/2021
+10:00 Standup
+
 ### 26/11/2021
 11:00-12:00 Retro (Milan Weug will attend)
