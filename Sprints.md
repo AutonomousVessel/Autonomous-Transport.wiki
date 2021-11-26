@@ -51,7 +51,22 @@
 * finish like 70% of the web app during this sprint.
 
 ### 16/11/2021
-09:00 Sprint planning
+10:00 Sprint planning and Standup
+
+### 17/11/2021
+10:00 Standup
+
+### 18/11/2021
+10:00 Standup
+
+### 19/11/2021
+09:30 Standup
+
+### 22/11/2021
+13:00 Standup
+
+### 23/11/2021
+09:45 Standup
 
 ### 25/11/2021
 10:00 Standup
