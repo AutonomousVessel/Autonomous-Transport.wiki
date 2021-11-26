@@ -73,3 +73,25 @@
 
 ### 26/11/2021
 11:00-12:00 Retro (Milan Weug will attend)
+
+# Sprint 4
+29/11/2021 - 10/12/2021
+* Team coach: Amjad
+* Tracker(s): Hao
+* On-site-customer(s): Boris, Helvis
+* Developer: Aadya
+
+## Sprint goals
+* Finishing the game.
+* Get the website ready and responsive.
+* Using the GitHub workflow to test the product.
+* Prepare retro every day after work.
+
+### 26/11/2021
+13:30 Sprint planning
+
+### 29/11/2021
+somewhere Stand up
+
+### 10/12/2021
+11:00 Retrospective
