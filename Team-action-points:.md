@@ -23,7 +23,7 @@
 * Finish my school work on time so it won't interrupt my project work.
 
 
-#Sprint 2:
+# Sprint 2:
 ## Hao:
 * Stay more focused while project hours so I can be more productive.
 * Prepare better for the retro as in more information about what I did in my role.
@@ -45,7 +45,7 @@
 * Help the team to focus on project deliverables.
 * Finish reading the quadrants and documenting my work for PPDA.
 
-#Sprint 3:
+# Sprint 3:
 ## Hao:
 * Improving my skills to work better with my teammates.
 * When someone shows me something not about the project during project hours I should motivate him to work.
@@ -67,7 +67,7 @@
 * Be more assertive in the team and Monitor the work.
 * Finish reading the quadrants and documenting my work for PPDA.
 
-#Sprint 4:
+# Sprint 4:
 ## Hao:
 * Focusing to define problems and making the US smaller.
 * Get better sleep and a schedule for the bus so I will be more on time.
@@ -89,7 +89,7 @@
 * Help the team focus more on finishing tasks.
 * As a team coach make the team members work together more on the tasks.
 
-#Sprint 5:
+# Sprint 5:
 ## Hao:
 * 
 * 
@@ -111,7 +111,7 @@
 * 
 * 
 
-#Sprint 6:
+# Sprint 6:
 ## Hao:
 * 
 * 
