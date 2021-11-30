@@ -1,6 +1,7 @@
-#Sprint 1:
-##Hao:
-* Make a planning so I can spend my time better. I will then have enough time to work on the project and assignment this way.
+# Sprint 1:
+
+## Hao:
+* Make a plan so I can spend my time better. I will then have enough time to work on the project and assignment this way.
 * Stay more with the team instead of other teams. It is more outside the project hours but should be socializing more inside the team.
 * Focus better on the assignment even it is small. Taking it seriously because will help on the later assignments.
 
