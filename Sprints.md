@@ -90,8 +90,8 @@
 ### 26/11/2021
 13:30 Sprint planning
 
-### 29/11/2021
-somewhere Stand up
+### 03/12/2021
+09:00 Demo
 
 ### 10/12/2021
 11:00 Retrospective
