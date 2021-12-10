@@ -81,9 +81,10 @@
 * 
 * 
 ## Aadya:
-* 
-* 
-* 
+* OOP exam prep.
+* DDB book.
+* Be more concise and on point.
+* Be more involved and do project docs.
 ## Amjad:
 * Start taking real steps to finish my pending work.
 * Help the team focus more on finishing tasks.
