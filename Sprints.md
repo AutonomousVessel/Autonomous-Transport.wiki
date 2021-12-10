@@ -95,3 +95,26 @@
 
 ### 10/12/2021
 11:00 Retrospective
+
+# Sprint 5
+13/12/2021 - 24/12/2021
+* Team coach: Aadya
+* Tracker(s): Boris
+* On-site-customer(s): Hao, Amjad
+* Developer: Helvis
+
+## Sprint goals
+* Create Test-scripts for usability and functional testing
+* Finish Functional testing 
+* Finish Usability testing
+* Note working hours as a team (for project management)
+* Feedback from client about the progress so far
+
+### 10/12/2021
+13:00 Sprint Planning
+
+### 17/12/2021
+Client Feedback (demo ppt) 
+
+### 24/12/2021
+9:00 Retrospective
