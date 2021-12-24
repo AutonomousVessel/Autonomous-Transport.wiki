@@ -133,7 +133,7 @@ Client Feedback (demo ppt)
 * Finish all implementations from the feedback from usability tests
 
 ### 24/12/2021
-13:00 Sprint Planning
+10:20 Sprint Planning
 
 ### 14/1/2022
  
