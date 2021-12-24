@@ -118,3 +118,29 @@ Client Feedback (demo ppt)
 
 ### 24/12/2021
 9:00 Retrospective
+
+# Sprint 6
+10/1/2022 - 21/1/2022
+* Team coach: Aadya
+* Tracker(s): Boris
+* On-site-customer(s): Hao, Amjad
+* Developer: Hell-vis
+
+## Sprint goals
+* Complete Portfolio - 19th Jan
+* Create portfolio based Presentation for deliverables - 19th Jan
+* Create Demo presentation - 19th Jan
+* Finish all implementations from the feedback from usability tests
+
+### 24/12/2021
+13:00 Sprint Planning
+
+### 14/1/2022
+ 
+
+### 20/1/2022
+* Portfolio based presentation :- 9:00 - 9:20
+
+### 21/1/2022
+9:00 Retrospective
+
